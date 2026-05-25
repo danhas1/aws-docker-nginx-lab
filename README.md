@@ -23,12 +23,12 @@ This lab demonstrates how to:
 
 ### EC2 Instance Running
 
-![EC2](screenshots/ec2-running.png)
+![EC2](screenshots/Screenshot%202026-05-25%20at%2017.02.24.png)
 
 ### Docker Container Running
 
-![Docker](screenshots/docker-ps.png)
+![Docker](screenshots/Screenshot%202026-05-25%20at%2017.23.26.png)
 
 ### Nginx Welcome Page
 
-![Nginx](screenshots/nginx-browser.png)
+![Nginx](screenshots/Screenshot%202026-05-25%20at%2017.25.13.png)
